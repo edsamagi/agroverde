@@ -1,0 +1,8 @@
+android:
+  manifest:
+    queries:
+      - intent:
+          action: android.intent.action.VIEW
+          data:
+            scheme: https
+            host: wa.me

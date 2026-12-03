@@ -1,5 +1,5 @@
 # Lee la configuración de la base de datos desde el archivo .env (la clave no va en el código).
-# El .env no se entrega ni se sube a Git.
+# El .env no se entrega ni se sube a Git; se entrega .env.example como plantilla.
 import os
 
 _RAIZ = os.path.dirname(os.path.abspath(__file__))

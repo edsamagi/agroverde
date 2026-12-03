@@ -231,6 +231,6 @@ JOIN fincas   f ON f.id_finca   = l.id_finca;
 -- Usuario de la aplicacion con minimo privilegio (NO usar root)
 -- Cambia la clave antes de entregar.
 -- ---------------------------------------------------------------------
-CREATE USER IF NOT EXISTS 'agroverde_app'@'localhost' IDENTIFIED BY 'Agro@2026';
+CREATE USER IF NOT EXISTS 'agroverde_app'@'localhost' IDENTIFIED BY 'CambiaEstaClave_2026';
 GRANT SELECT, INSERT, UPDATE, DELETE ON agroverde.* TO 'agroverde_app'@'localhost';
 FLUSH PRIVILEGES;

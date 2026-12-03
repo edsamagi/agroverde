@@ -29,17 +29,17 @@ INSERT INTO usuarios (id_usuario, id_tenant, rol, nombres, apellidos, documento_
    'pbkdf2_sha256$200000$11223344556677889900aabbccddeeff$13b40eda215f0107a0f48e745519db5a546fc79539256693f088ba4ed43a4217');
 
 INSERT INTO clientes (id_cliente, id_tenant, id_agronomo_asignado, nombres_completos, telefono_whatsapp, direccion_municipio) VALUES
-  (@c1, @t1, @u2, 'Sebastián Torres',        '3101234567', 'La union, Valle'),
-  (@c2, @t1, @u2, 'Finca Los Andes S.A.S.',  '3209876543', 'Roldanillo, Valle'),
-  (@c3, @t2, @u3, 'María Rojas',             '3005551234', 'Zarzal, Valle');
+  (@c1, @t1, @u2, 'Sebastián Torres',        '3101234567', 'Pitalito, Huila'),
+  (@c2, @t1, @u2, 'Finca Los Andes S.A.S.',  '3209876543', 'Garzón, Huila'),
+  (@c3, @t2, @u3, 'María Rojas',             '3005551234', 'Neiva, Huila');
 
 INSERT INTO fincas (id_finca, id_tenant, id_cliente, nombre_finca, municipio_vereda) VALUES
-  (@f1, @t1, @c1, 'La Esperanza', 'La union - vereda San luis'),
-  (@f2, @t1, @c2, 'Los Andes',    'Roldanillo - vereda Santa rita'),
-  (@f3, @t2, @c3, 'El Mirador',   'Neiva - vereda Limones');
+  (@f1, @t1, @c1, 'La Esperanza', 'Pitalito - vereda El Cedro'),
+  (@f2, @t1, @c2, 'Los Andes',    'Garzón - vereda La Unión'),
+  (@f3, @t2, @c3, 'El Mirador',   'Neiva - vereda San Luis');
 
 INSERT INTO lotes (id_lote, id_finca, nombre_lote, nombre_cultivo, variedad_cultivo, area_hectareas) VALUES
-  (@l1, @f1, 'Lote 1',     'Uva',     'Isabella', 2.50),
+  (@l1, @f1, 'Lote 1',     'Café',     'Castillo', 2.50),
   (@l2, @f1, 'Lote 2',     'Pimentón', NULL,       1.20),
   (@l3, @f2, 'Lote Norte', 'Lulo',     'Castilla', 3.00),
   (@l4, @f3, 'Lote A',     'Maíz',     'Criollo',  4.00);
